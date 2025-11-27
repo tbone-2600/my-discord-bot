@@ -1,5 +1,6 @@
 // Require the necessary discord.js classes
 const { Client, Events, GatewayIntentBits } = require('discord.js');
+require('dotenv').config();
 
 // Create a new client instance
 const client = new Client({ intents: [GatewayIntentBits.Guilds] });
@@ -12,4 +13,4 @@ client.once(Events.ClientReady, (readyClient) => {
 });
 
 // Log in to Discord with your client's token
-client.login("NzYwM2Fs5TGdfd3YT2d2NDI4MUy.X36Ghdsw.E92hdU25hdI2gsj4542Th6XZf7RoMo");
+client.login(process.env.BOT_TOKEN);
